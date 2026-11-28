@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+<style>
+body{
+    background:#0f0f1a;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    margin:0;
+}
+header{
+    padding:50px;
+    background:linear-gradient(90deg,#6a00ff,#00c3ff);
+}
+h1{
+    font-size:50px;
+}
+button{
+    padding:15px 30px;
+    background:#00ffff;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+button:hover{
+    background:white;
+}
+.box{
+    margin:30px;
+    padding:30px;
+    background:#1c1c30;
+    border-radius:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>WELCOME TO MY WEBSITE</h1>
+<p>My first creative website</p>
+</header>
+
+<div class="box">
+<h2>About Me</h2>
+<p>I love coding and technology!</p>
+<button onclick="hello()">Click Me</button>
+<p id="demo"></p>
+</div>
+
+<script>
+function hello(){
+    document.getElementById("demo").innerHTML=
+    "Hello! Thanks for visiting my website!";
+}
+</script>
+
+</body>
+</html>
