@@ -6,37 +6,204 @@
 <title>Jagriti Pandey | Portfolio</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#0b1020;color:white;line-height:1.6}
-header{background:#17243b;padding:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:10}
-.logo{font-size:25px;font-weight:bold;color:#61dafb}
-nav a{color:white;text-decoration:none;margin:8px}
-nav a:hover{color:#61dafb}
-section{padding:65px 9%}
-.hero{min-height:85vh;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
-.hero h1{font-size:45px}
-.hero h1 span{color:#61dafb}
-p{color:#cbd5e1;margin:10px 0}
-.hero p{max-width:600px}
-h2{color:#61dafb;font-size:32px;margin-bottom:20px}
-.card{background:#1b2940;padding:23px;border-radius:12px;border:1px solid #33445f;margin:12px 0}
-.card h3{color:#61dafb;margin-bottom:10px}
-.profile{width:180px;height:180px;border-radius:50%;background:linear-gradient(135deg,#61dafb,#9274ff);display:grid;place-items:center;font-size:60px;font-weight:bold;color:#101827}
-.btn{display:inline-block;background:#61dafb;color:#101827;padding:11px 20px;border:0;border-radius:7px;text-decoration:none;margin:8px 5px 8px 0;cursor:pointer;font-weight:bold}
-.container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.skill{margin:15px 0}
-.bar{height:10px;background:#34445e;border-radius:10px;overflow:hidden;margin-top:7px}
-.bar span{display:block;height:100%;background:#61dafb}
-input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #52637d;border-radius:7px;background:#101827;color:white}
-textarea{min-height:110px}
-footer{text-align:center;padding:25px;background:#17243b}
-#top{position:fixed;bottom:20px;right:20px;display:none}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#0b1020;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:#17243b;
+padding:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+.logo{
+font-size:25px;
+font-weight:bold;
+color:#61dafb;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:8px;
+}
+
+nav a:hover{
+color:#61dafb;
+}
+
+section{
+padding:65px 9%;
+}
+
+.hero{
+min-height:85vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero h1 span{
+color:#61dafb;
+}
+
+p{
+color:#cbd5e1;
+margin:10px 0;
+}
+
+.hero p{
+max-width:600px;
+}
+
+h2{
+color:#61dafb;
+font-size:32px;
+margin-bottom:20px;
+}
+
+.card{
+background:#1b2940;
+padding:23px;
+border-radius:12px;
+border:1px solid #33445f;
+margin:12px 0;
+}
+
+.card h3{
+color:#61dafb;
+margin-bottom:10px;
+}
+
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+background:linear-gradient(135deg,#61dafb,#9274ff);
+display:grid;
+place-items:center;
+font-size:60px;
+font-weight:bold;
+color:#101827;
+}
+
+.btn{
+display:inline-block;
+background:#61dafb;
+color:#101827;
+padding:11px 20px;
+border:0;
+border-radius:7px;
+text-decoration:none;
+margin:8px 5px 8px 0;
+cursor:pointer;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#9274ff;
+color:white;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+
+.skill{
+margin:15px 0;
+}
+
+.bar{
+height:10px;
+background:#34445e;
+border-radius:10px;
+overflow:hidden;
+margin-top:7px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#61dafb;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #52637d;
+border-radius:7px;
+background:#101827;
+color:white;
+font-family:Arial,sans-serif;
+}
+
+textarea{
+min-height:110px;
+resize:vertical;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#17243b;
+}
+
+#top{
+position:fixed;
+bottom:20px;
+right:20px;
+display:none;
+}
+
 @media(max-width:650px){
-header{flex-direction:column;gap:12px}
-nav{text-align:center}
-nav a{display:inline-block;font-size:14px}
-.hero h1{font-size:35px}
-section{padding:45px 6%}
+
+header{
+flex-direction:column;
+gap:12px;
+}
+
+nav{
+text-align:center;
+}
+
+nav a{
+display:inline-block;
+font-size:14px;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+section{
+padding:45px 6%;
+}
+
 }
 </style>
 </head>
@@ -45,6 +212,7 @@ section{padding:45px 6%}
 
 <header>
 <div class="logo">JP Portfolio</div>
+
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
@@ -56,64 +224,124 @@ section{padding:45px 6%}
 </nav>
 </header>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
+
 <div>
-<h1>Hello, I'm<br><span>Jagriti Pandey</span></h1>
-<p>Welcome to my personal portfolio website. I am a student, technology learner and aspiring professional. I love learning new skills and creating useful projects.</p>
+<h1>Hello, I'm<br>
+<span>Jagriti Pandey</span></h1>
+
+<p>
+Welcome to my personal portfolio website.
+I am a student, technology learner and aspiring professional.
+I love learning new skills and creating useful projects.
+</p>
+
 <a href="#projects" class="btn">Explore Projects</a>
 <a href="#contact" class="btn">Contact Me</a>
+
 <p id="clock"></p>
 </div>
+
 <div class="profile">JP</div>
+
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
+
 <h2>About Me</h2>
+
 <div class="container">
+
 <div class="card">
 <h3>Who Am I?</h3>
-<p>My name is Jagriti Pandey. I am interested in technology, programming, web development and professional growth. My goal is to improve my knowledge and develop practical skills.</p>
+<p>
+My name is Jagriti Pandey.
+I am interested in technology, programming,
+web development and professional growth.
+</p>
 </div>
+
 <div class="card">
 <h3>My Mission</h3>
-<p>To learn new technologies, improve my skills and build useful projects.</p>
+<p>
+To learn new technologies, improve my skills
+and build useful projects.
+</p>
 </div>
+
 <div class="card">
 <h3>My Vision</h3>
-<p>To become a skilled, confident and responsible professional.</p>
+<p>
+To become a skilled, confident and responsible professional.
+</p>
 </div>
+
 </div>
 </section>
 
+<!-- EDUCATION -->
+
 <section id="education">
+
 <h2>My Education</h2>
+
 <div class="card">
 <h3>B.Tech - First Year</h3>
 <p>Branch: Add your branch name</p>
 <p>College: Add your college name</p>
 <p>University: Add your university name</p>
 </div>
+
 <div class="card">
 <h3>Class 12</h3>
 <p>Stream: Science (PCM)</p>
 <p>School: Add your school name</p>
 </div>
+
 <div class="card">
 <h3>Class 10</h3>
 <p>School: Add your school name</p>
 </div>
+
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
+
 <h2>My Skills</h2>
+
 <div class="container">
+
 <div class="card">
 <h3>Technical Skills</h3>
-<div class="skill">HTML<div class="bar"><span style="width:45%"></span></div></div>
-<div class="skill">CSS<div class="bar"><span style="width:35%"></span></div></div>
-<div class="skill">JavaScript<div class="bar"><span style="width:20%"></span></div></div>
-<div class="skill">C Programming<div class="bar"><span style="width:30%"></span></div></div>
+
+<div class="skill">
+HTML
+<div class="bar"><span style="width:45%"></span></div>
 </div>
+
+<div class="skill">
+CSS
+<div class="bar"><span style="width:35%"></span></div>
+</div>
+
+<div class="skill">
+JavaScript
+<div class="bar"><span style="width:20%"></span></div>
+</div>
+
+<div class="skill">
+C Programming
+<div class="bar"><span style="width:30%"></span></div>
+</div>
+
+</div>
+
 <div class="card">
 <h3>Professional Skills</h3>
 <p>Communication</p>
@@ -123,110 +351,188 @@ section{padding:45px 6%}
 <p>Creative Thinking</p>
 <p>Continuous Learning</p>
 </div>
+
 </div>
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
+
 <h2>My Projects</h2>
+
 <div class="container">
+
 <div class="card">
 <h3>Personal Portfolio</h3>
-<p>A personal website to display my introduction, skills and projects.</p>
+<p>
+A personal website to display my introduction,
+skills and projects.
+</p>
 <p>HTML | CSS | JavaScript</p>
 </div>
+
 <div class="card">
 <h3>C Programming Project</h3>
-<p>A collection of C programming practice programs and exercises.</p>
+<p>
+A collection of C programming practice programs
+and exercises.
+</p>
 <p>C Language</p>
 </div>
+
 <div class="card">
 <h3>Future Project</h3>
-<p>More interesting projects will be added as I continue learning.</p>
+<p>
+More interesting projects will be added
+as I continue learning.
+</p>
 <p>Coming Soon</p>
 </div>
+
 </div>
 </section>
+
+<!-- CAREER -->
 
 <section id="career">
+
 <h2>Professional Development</h2>
+
 <div class="container">
+
 <div class="card">
 <h3>Career Goals</h3>
-<p>Build technical knowledge and prepare for future career opportunities.</p>
+<p>
+Build technical knowledge and prepare
+for future career opportunities.
+</p>
 </div>
+
 <div class="card">
 <h3>Technical Growth</h3>
-<p>Improve programming, computer science and web development skills.</p>
+<p>
+Improve programming, computer science
+and web development skills.
+</p>
 </div>
+
 <div class="card">
 <h3>Personal Growth</h3>
-<p>Develop confidence, communication and teamwork abilities.</p>
+<p>
+Develop confidence, communication
+and teamwork abilities.
+</p>
 </div>
+
 </div>
 </section>
+
+<!-- CONTACT -->
 
 <section id="contact">
+
 <h2>Contact Me</h2>
+
 <div class="card">
-<form id="contactForm">
+
+<form
+action="https://formsubmit.co/jagritip608@gmail.com"
+method="POST">
+
 <label>Your Name</label>
-<input type="text" id="name" placeholder="Enter your name" required>
+
+<input
+type="text"
+name="name"
+placeholder="Enter your name"
+required>
 
 <label>Your Email</label>
-<input type="email" id="email" placeholder="Enter your email" required>
+
+<input
+type="email"
+name="email"
+placeholder="Enter your email"
+required>
 
 <label>Your Message</label>
-<textarea id="message" placeholder="Write your message" required></textarea>
 
-<button class="btn" type="submit">Send Message</button>
+<textarea
+name="message"
+placeholder="Write your message"
+required></textarea>
+
+<input
+type="hidden"
+name="_subject"
+value="New Portfolio Contact Message">
+
+<button class="btn" type="submit">
+Send Message
+</button>
+
 </form>
-<p id="status"></p>
+
 <p>Email: jagritip608@gmail.com</p>
-<p>GitHub: Add your GitHub profile link</p>
+
+<p>
+GitHub:
+<a href="https://github.com/jagritip608-debug"
+target="_blank" style="color:#61dafb;">
+Visit My GitHub
+</a>
+</p>
+
 </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-<p>© <span id="year"></span> Jagriti Pandey. All Rights Reserved.</p>
+
+<p>
+© <span id="year"></span>
+Jagriti Pandey. All Rights Reserved.
+</p>
+
 <p>Made with HTML, CSS and JavaScript.</p>
+
 </footer>
 
-<button class="btn" id="top" onclick="window.scrollTo(0,0)">↑ Top</button>
+<button class="btn" id="top"
+onclick="window.scrollTo(0,0)">
+↑ Top
+</button>
 
 <script>
+
+// Live Clock
+
 function updateClock(){
+
 document.getElementById("clock").textContent =
 new Date().toLocaleString();
+
 }
+
 updateClock();
 setInterval(updateClock,1000);
+
+// Current Year
 
 document.getElementById("year").textContent =
 new Date().getFullYear();
 
+// Back To Top
+
 window.addEventListener("scroll",function(){
+
 document.getElementById("top").style.display =
 window.scrollY > 300 ? "block" : "none";
+
 });
 
-document.getElementById("contactForm").addEventListener("submit",function(e){
-e.preventDefault();
-
-const name=document.getElementById("name").value;
-const email=document.getElementById("email").value;
-const message=document.getElementById("message").value;
-
-const subject=encodeURIComponent("Portfolio Contact from "+name);
-const body=encodeURIComponent(
-"Name: "+name+"\nEmail: "+email+"\nMessage: "+message
-);
-
-window.location.href=
-"mailto:jagritip608@gmail.com?subject="+subject+"&body="+body;
-
-document.getElementById("status").textContent=
-"Your email app is opening. Replace the example email address with your real email.";
-});
 </script>
 
 </body>
