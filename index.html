@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jagriti Pandey | Portfolio</title>
+
+<title>Jagriti Pandey | AI & DS Portfolio</title>
 
 <style>
 *{
@@ -17,19 +18,19 @@ body{
 font-family:Arial,sans-serif;
 background:#0b1020;
 color:white;
-line-height:1.6;
+line-height:1.7;
 }
 
 header{
 background:#17243b;
-padding:18px;
+padding:18px 7%;
 display:flex;
 justify-content:space-between;
 align-items:center;
 flex-wrap:wrap;
 position:sticky;
 top:0;
-z-index:10;
+z-index:100;
 }
 
 .logo{
@@ -41,7 +42,8 @@ color:#61dafb;
 nav a{
 color:white;
 text-decoration:none;
-margin:8px;
+margin:7px;
+font-size:14px;
 }
 
 nav a:hover{
@@ -50,6 +52,7 @@ color:#61dafb;
 
 section{
 padding:65px 9%;
+scroll-margin-top:80px;
 }
 
 .hero{
@@ -63,6 +66,7 @@ flex-wrap:wrap;
 
 .hero h1{
 font-size:45px;
+line-height:1.3;
 }
 
 .hero h1 span{
@@ -81,7 +85,7 @@ max-width:600px;
 h2{
 color:#61dafb;
 font-size:32px;
-margin-bottom:20px;
+margin-bottom:22px;
 }
 
 .card{
@@ -90,6 +94,12 @@ padding:23px;
 border-radius:12px;
 border:1px solid #33445f;
 margin:12px 0;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#61dafb;
 }
 
 .card h3{
@@ -97,16 +107,23 @@ color:#61dafb;
 margin-bottom:10px;
 }
 
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+
 .profile{
-width:180px;
-height:180px;
+width:190px;
+height:190px;
 border-radius:50%;
 background:linear-gradient(135deg,#61dafb,#9274ff);
 display:grid;
 place-items:center;
-font-size:60px;
+font-size:65px;
 font-weight:bold;
 color:#101827;
+border:5px solid #61dafb;
 }
 
 .btn{
@@ -127,12 +144,6 @@ background:#9274ff;
 color:white;
 }
 
-.container{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:18px;
-}
-
 .skill{
 margin:15px 0;
 }
@@ -151,6 +162,11 @@ height:100%;
 background:#61dafb;
 }
 
+.highlight{
+color:#61dafb;
+font-weight:bold;
+}
+
 input,textarea{
 width:100%;
 padding:12px;
@@ -167,6 +183,10 @@ min-height:110px;
 resize:vertical;
 }
 
+label{
+color:#cbd5e1;
+}
+
 footer{
 text-align:center;
 padding:25px;
@@ -178,6 +198,16 @@ position:fixed;
 bottom:20px;
 right:20px;
 display:none;
+}
+
+.github-card{
+text-align:center;
+padding:35px;
+}
+
+.github-icon{
+font-size:55px;
+margin-bottom:10px;
 }
 
 @media(max-width:650px){
@@ -193,7 +223,7 @@ text-align:center;
 
 nav a{
 display:inline-block;
-font-size:14px;
+font-size:13px;
 }
 
 .hero h1{
@@ -210,7 +240,10 @@ padding:45px 6%;
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
 <div class="logo">JP Portfolio</div>
 
 <nav>
@@ -219,9 +252,12 @@ padding:45px 6%;
 <a href="#education">Education</a>
 <a href="#skills">Skills</a>
 <a href="#projects">Projects</a>
+<a href="#github">GitHub</a>
+<a href="#achievements">Achievements</a>
 <a href="#career">Career</a>
 <a href="#contact">Contact</a>
 </nav>
+
 </header>
 
 <!-- HOME -->
@@ -229,19 +265,27 @@ padding:45px 6%;
 <section class="hero" id="home">
 
 <div>
-<h1>Hello, I'm<br>
-<span>Jagriti Pandey</span></h1>
+
+<h1>
+Hello, I'm<br>
+<span>Jagriti Pandey</span>
+</h1>
+
+<h3>AI & Data Science Student</h3>
 
 <p>
 Welcome to my personal portfolio website.
-I am a student, technology learner and aspiring professional.
-I love learning new skills and creating useful projects.
+I am a B.Tech student specializing in Artificial Intelligence
+and Data Science. I am passionate about technology,
+programming, web development and continuous learning.
 </p>
 
 <a href="#projects" class="btn">Explore Projects</a>
+
 <a href="#contact" class="btn">Contact Me</a>
 
 <p id="clock"></p>
+
 </div>
 
 <div class="profile">JP</div>
@@ -260,27 +304,29 @@ I love learning new skills and creating useful projects.
 <h3>Who Am I?</h3>
 <p>
 My name is Jagriti Pandey.
-I am interested in technology, programming,
-web development and professional growth.
+I am pursuing B.Tech in Artificial Intelligence
+and Data Science.
 </p>
 </div>
 
 <div class="card">
 <h3>My Mission</h3>
 <p>
-To learn new technologies, improve my skills
-and build useful projects.
+To learn modern technologies, improve my technical
+knowledge and create useful projects.
 </p>
 </div>
 
 <div class="card">
 <h3>My Vision</h3>
 <p>
-To become a skilled, confident and responsible professional.
+To become a skilled, confident and responsible
+technology professional.
 </p>
 </div>
 
 </div>
+
 </section>
 
 <!-- EDUCATION -->
@@ -290,21 +336,47 @@ To become a skilled, confident and responsible professional.
 <h2>My Education</h2>
 
 <div class="card">
-<h3>B.Tech - First Year</h3>
-<p>Branch: Add your branch name</p>
-<p>College: Add your college name</p>
-<p>University: Add your university name</p>
+
+<h3>Bachelor of Technology (B.Tech)</h3>
+
+<p>
+<span class="highlight">Branch:</span>
+Artificial Intelligence and Data Science (AI & DS)
+</p>
+
+<p>
+<span class="highlight">College:</span>
+School of Management Sciences, Lucknow
+</p>
+
+<p>
+<span class="highlight">University:</span>
+Dr. A.P.J. Abdul Kalam Technical University, Lucknow
+</p>
+
+<p>
+<span class="highlight">Course:</span>
+B.Tech - First Year
+</p>
+
 </div>
 
 <div class="card">
-<h3>Class 12</h3>
-<p>Stream: Science (PCM)</p>
-<p>School: Add your school name</p>
+
+<h3>Class 12th - Intermediate</h3>
+
+<p><span class="highlight">Stream:</span> Science (PCM)</p>
+
+<p><span class="highlight">Percentage:</span> 71.6%</p>
+
 </div>
 
 <div class="card">
-<h3>Class 10</h3>
-<p>School: Add your school name</p>
+
+<h3>Class 10th - High School</h3>
+
+<p><span class="highlight">Percentage:</span> 81.66%</p>
+
 </div>
 
 </section>
@@ -318,41 +390,54 @@ To become a skilled, confident and responsible professional.
 <div class="container">
 
 <div class="card">
+
 <h3>Technical Skills</h3>
 
 <div class="skill">
 HTML
-<div class="bar"><span style="width:45%"></span></div>
+<div class="bar">
+<span style="width:45%"></span>
+</div>
 </div>
 
 <div class="skill">
 CSS
-<div class="bar"><span style="width:35%"></span></div>
+<div class="bar">
+<span style="width:35%"></span>
+</div>
 </div>
 
 <div class="skill">
 JavaScript
-<div class="bar"><span style="width:20%"></span></div>
+<div class="bar">
+<span style="width:20%"></span>
+</div>
 </div>
 
 <div class="skill">
 C Programming
-<div class="bar"><span style="width:30%"></span></div>
+<div class="bar">
+<span style="width:30%"></span>
+</div>
 </div>
 
 </div>
 
 <div class="card">
+
 <h3>Professional Skills</h3>
+
 <p>Communication</p>
 <p>Teamwork</p>
 <p>Problem Solving</p>
 <p>Time Management</p>
 <p>Creative Thinking</p>
 <p>Continuous Learning</p>
+
 </div>
 
 </div>
+
 </section>
 
 <!-- PROJECTS -->
@@ -364,33 +449,125 @@ C Programming
 <div class="container">
 
 <div class="card">
-<h3>Personal Portfolio</h3>
+
+<h3>Personal Portfolio Website</h3>
+
 <p>
-A personal website to display my introduction,
-skills and projects.
+A personal website to showcase my introduction,
+education, skills and projects.
 </p>
+
 <p>HTML | CSS | JavaScript</p>
+
 </div>
 
 <div class="card">
+
 <h3>C Programming Project</h3>
+
 <p>
 A collection of C programming practice programs
-and exercises.
+and beginner-level projects.
 </p>
+
 <p>C Language</p>
+
 </div>
 
 <div class="card">
-<h3>Future Project</h3>
+
+<h3>AI & Data Science Projects</h3>
+
 <p>
-More interesting projects will be added
-as I continue learning.
+Exploring Artificial Intelligence, Data Science
+and new technology-based projects.
 </p>
+
 <p>Coming Soon</p>
+
 </div>
 
 </div>
+
+</section>
+
+<!-- GITHUB -->
+
+<section id="github">
+
+<h2>My GitHub Profile</h2>
+
+<div class="card github-card">
+
+<div class="github-icon">💻</div>
+
+<h3>Explore My Coding Journey</h3>
+
+<p>
+Visit my GitHub profile to explore my programming
+practice, projects, source code and development journey.
+</p>
+
+<p>
+GitHub Username: jagritip608-debug
+</p>
+
+<a
+href="https://github.com/jagritip608-debug"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">
+
+Visit My GitHub →
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+<h2>Certifications & Achievements</h2>
+
+<div class="container">
+
+<div class="card">
+
+<h3>Academic Achievement</h3>
+
+<p>Class 10th: 81.66%</p>
+
+<p>Class 12th: 71.6%</p>
+
+</div>
+
+<div class="card">
+
+<h3>Learning Journey</h3>
+
+<p>
+Currently learning programming, web development
+and computer science fundamentals.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Future Certifications</h3>
+
+<p>
+Interested in earning certifications in
+Artificial Intelligence, Data Science and Programming.
+</p>
+
+</div>
+
+</div>
+
 </section>
 
 <!-- CAREER -->
@@ -402,30 +579,40 @@ as I continue learning.
 <div class="container">
 
 <div class="card">
-<h3>Career Goals</h3>
+
+<h3>Career Objective</h3>
+
 <p>
-Build technical knowledge and prepare
-for future career opportunities.
+To build a successful career in the technology
+industry through continuous learning and practical experience.
 </p>
+
 </div>
 
 <div class="card">
+
 <h3>Technical Growth</h3>
+
 <p>
-Improve programming, computer science
-and web development skills.
+Develop knowledge of Artificial Intelligence,
+Data Science, programming and web development.
 </p>
+
 </div>
 
 <div class="card">
+
 <h3>Personal Growth</h3>
+
 <p>
-Develop confidence, communication
-and teamwork abilities.
+Improve communication, confidence, teamwork
+and leadership abilities.
 </p>
+
 </div>
 
 </div>
+
 </section>
 
 <!-- CONTACT -->
@@ -468,23 +655,38 @@ type="hidden"
 name="_subject"
 value="New Portfolio Contact Message">
 
+<input
+type="hidden"
+name="_captcha"
+value="true">
+
 <button class="btn" type="submit">
 Send Message
 </button>
 
 </form>
 
-<p>Email: jagritip608@gmail.com</p>
+<p>
+<span class="highlight">Email:</span>
+jagritip608@gmail.com
+</p>
 
 <p>
-GitHub:
-<a href="https://github.com/jagritip608-debug"
-target="_blank" style="color:#61dafb;">
+<span class="highlight">GitHub:</span>
+
+<a
+href="https://github.com/jagritip608-debug"
+target="_blank"
+rel="noopener noreferrer"
+style="color:#61dafb">
+
 Visit My GitHub
+
 </a>
 </p>
 
 </div>
+
 </section>
 
 <!-- FOOTER -->
@@ -496,35 +698,48 @@ Visit My GitHub
 Jagriti Pandey. All Rights Reserved.
 </p>
 
-<p>Made with HTML, CSS and JavaScript.</p>
+<p>
+Designed & Developed with HTML, CSS and JavaScript.
+</p>
+
+<p>
+AI & Data Science Student | Lucknow
+</p>
 
 </footer>
 
-<button class="btn" id="top"
-onclick="window.scrollTo(0,0)">
+<!-- BACK TO TOP -->
+
+<button
+class="btn"
+id="top"
+onclick="window.scrollTo({top:0,behavior:'smooth'})">
+
 ↑ Top
+
 </button>
 
 <script>
 
-// Live Clock
+// LIVE CLOCK
 
 function updateClock(){
 
 document.getElementById("clock").textContent =
-new Date().toLocaleString();
+"Current Date & Time: " + new Date().toLocaleString();
 
 }
 
 updateClock();
+
 setInterval(updateClock,1000);
 
-// Current Year
+// CURRENT YEAR
 
 document.getElementById("year").textContent =
 new Date().getFullYear();
 
-// Back To Top
+// BACK TO TOP
 
 window.addEventListener("scroll",function(){
 
